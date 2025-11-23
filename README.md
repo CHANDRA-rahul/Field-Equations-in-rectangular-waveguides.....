@@ -16,6 +16,8 @@ __Pipe for Microwaves__:
 
 A rectangular waveguide works like a water pipe—just as water flows only through the pipe’s hollow space, electromagnetic waves travel only inside the waveguide.
 
+
+
 __Highway for Signals__:
 
 It acts like a dedicated highway for microwave signals, guiding them in one direction without letting them scatter around.
@@ -85,6 +87,9 @@ Employed in electronic warfare, missile guidance systems, and high-power microwa
 
 9.__Scientific Research__:
 Utilized in particle accelerators, plasma research, and high-frequency laboratory experiments.
+
+
+
 
 
 __CONCLUSION__
